@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  margin: 0;
+  padding: 0;
+}
+
+.gallery-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.puppy-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 images per row */
+  gap: 20px;
+}
+
+.puppy-card {
+  background: #f9f9f9;
+  border: 1px solid #000;   /* BLACK BORDER */
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.puppy-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.puppy-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.puppy-card h3 {
+  margin: 10px;
+  padding: 10px 0;
+  font-family: "Poppins", "Segoe UI", sans-serif; /* Font upgrade */
+  font-size: 16px;
+  font-weight: 600;
+  color: #1b4332;
+
+  background: linear-gradient(135deg, #d8f3dc, #b7e4c7); /* Soft gradient */
+  border-radius: 20px; /* Rounded name tag */
+
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .puppy-grid {
+    grid-template-columns: 1fr;
+  }
+}
